@@ -7,7 +7,7 @@ public class BonusMilesService {
         } else {
             miles = 0;
         }
-       return miles;
+        return miles;
     }
 }
 
